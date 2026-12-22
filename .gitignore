@@ -1,6 +1,5 @@
 
 /results/
-/audit.zip
 /service_firmware/main/00_FFAA00CB.bin
 /audit/*
 !/audit/__init__.py
