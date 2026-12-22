@@ -1,0 +1,15 @@
+
+/results/
+/audit.zip
+/service_firmware/main/00_FFAA00CB.bin
+/audit/*
+!/audit/__init__.py
+!/audit/extract.py
+!/audit/analyze.py
+!/audit/scripts/
+/audit/scripts/*
+!/audit/scripts/*.java
+
+/.venv/
+__pycache__/
+*.py[cod]

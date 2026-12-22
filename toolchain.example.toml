@@ -1,0 +1,7 @@
+[tools]
+ghidra = 'C:/Tools/ghidra_12.2_PUBLIC'
+java_home = 'C:/Tools/jdk-25'
+objdump = 'C:/Tools/arm-gnu-toolchain/bin/arm-none-eabi-objdump.exe'
+cfr = 'C:/Tools/cfr-0.152.jar'
+ffdec = 'C:/Tools/ffdec/ffdec-cli.jar'
+# vmlinux_to_elf = 'C:/Tools/firmware-venv/Scripts/vmlinux-to-elf.exe'

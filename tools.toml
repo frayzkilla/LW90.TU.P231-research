@@ -1,0 +1,7 @@
+[tools]
+ghidra = 'C:/Users/frayz/AppData/Local/Temp/lexmark-toolchain-verify/ghidra_12.2_PUBLIC'
+java_home = 'C:/Users/frayz/AppData/Local/Temp/lexmark-toolchain-verify/jdk-25.0.5.1+2'
+objdump = 'C:/Users/frayz/AppData/Local/Temp/lexmark-mx711-tools/arm-binutils/ucrt64/bin/arm-none-eabi-objdump.exe'
+cfr = 'C:/Users/frayz/AppData/Local/Temp/lexmark-mx711-tools/cfr.jar'
+ffdec = 'C:/Users/frayz/AppData/Local/Temp/lexmark-mx711-tools/ffdec/ffdec-cli.jar'
+vmlinux_to_elf = 'C:/Users/frayz/AppData/Local/Temp/lexmark requirements 3ayh2s0i/venv/Scripts/vmlinux-to-elf.exe'
